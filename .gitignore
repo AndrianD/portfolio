@@ -83,8 +83,9 @@ dist/*
 # Don't ignore directories within dist
 # !dist/*/
 
-# Don't ignore the data directory and its contents within dist
+# Keep the stable CV path tracked and regenerate versioned PDFs at build time.
 !dist/data/
+dist/data/*
 !dist/data/cv.pdf
 
 

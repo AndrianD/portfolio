@@ -7,7 +7,8 @@ This is a portfolio made with sass and webpack 5.
 
 
 # Tuto
-Pour changer/MAJ le ***CV***, il faut remplacer le fichier dans `src/data/cv.pdf`et relancer un build pour que le nouveau fichier soit généré par wabpack.
+Pour mettre à jour le CV, remplace `src/data/cv.pdf`, lance `npm run build` et inclus les deux fichiers PDF suivis (`src/data/cv.pdf` et `dist/data/cv.pdf`) dans le commit.
+Au déploiement, exécute `npm run build` et publie le dossier `dist/` complet. Les deux liens du portfolio pointent vers un PDF dont le nom change avec son contenu, ce qui évite de réutiliser une ancienne copie en cache.
 
 ## Useful links
 

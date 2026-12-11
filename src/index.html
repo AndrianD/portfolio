@@ -6,11 +6,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta
       name="description"
-      content="Consultant Frontend Senior e-commerce spécialisé Vue.js, Nuxt.js, TypeScript, SAP Commerce Cloud, Salesforce Commerce Cloud, tracking GTM/Data Layer et automatisation IA."
+      content="Consultant Frontend Senior e-commerce spécialisé Vue.js, Nuxt.js, TypeScript, Salesforce Commerce Cloud, tracking GTM/Data Layer et automatisation IA."
     />
     <meta
       name="keywords"
-      content="Consultant Frontend Senior, Vue.js, Nuxt.js, TypeScript, e-commerce, SAP Commerce Cloud, Hybris, Salesforce Commerce Cloud, GTM, Data Layer, IA, automatisation"
+      content="Consultant Frontend Senior, Vue.js, Nuxt.js, TypeScript, e-commerce, Salesforce Commerce Cloud, GTM, Data Layer, IA, automatisation"
     />
     <meta name="author" content="Diz Andriana" />
     <title>Portfolio - Consultant Frontend Senior e-commerce</title>
@@ -52,12 +52,11 @@
           <span>Vue.js</span>
           <span>Nuxt.js</span>
           <span>TypeScript</span>
-          <span>SAP Commerce Cloud</span>
           <span>Salesforce Commerce Cloud</span>
           <span>GTM / Data Layer</span>
           <span>Automatisation & IA</span>
         </p>
-        <a href="/data/cv.pdf" class="btn-rounded-white" target="_blank"
+        <a href="<%= require('./data/cv.pdf') %>" class="btn-rounded-white" target="_blank"
           >Voir le CV</a
         >
       </div>
@@ -141,69 +140,13 @@
     <section id="experience">
       <h2 class="heading">Parcours professionnel</h2>
       <div id="experience-timeline">
-        <div data-date="2024 – actuel">
-          <h3>Nespresso</h3>
-          <h4>Consultant Frontend Senior / SAP Commerce Cloud</h4>
-          <p>
-            Intervention sur une plateforme e-commerce basée sur SAP Commerce
-            Cloud / Hybris, dans un environnement fortement orienté métier. Les
-            sujets concernent principalement la fiche produit, le catalogue, le
-            checkout, les promotions et le tracking marketing.
-          </p>
-          <p>
-            Mon rôle consiste à analyser les demandes du Product Owner et des
-            équipes métier, mesurer leur impact sur le frontend puis les
-            traduire en évolutions concrètes. J’interviens également sur la
-            fiabilité des événements de tracking et du Data Layer.
-          </p>
-          <ul>
-            <li>
-              Développement et maintenance de fonctionnalités frontend sur la
-              plateforme e-commerce.
-            </li>
-            <li>
-              Participation aux évolutions de la fiche produit, du catalogue et
-              du checkout.
-            </li>
-            <li>
-              Implémentation de règles métier liées aux promotions et aux prix
-              barrés.
-            </li>
-            <li>
-              Intégration des besoins fonctionnels avec HTML, CSS, JavaScript et
-              Apache Velocity.
-            </li>
-            <li>
-              Correction de bugs et maintenance évolutive afin d’améliorer la
-              stabilité de l’application.
-            </li>
-            <li>
-              Participation à la stratégie de tracking via Google Tag Manager.
-            </li>
-            <li>Développement et alimentation du Data Layer.</li>
-            <li>
-              Fiabilisation des événements local_event, page_builder,
-              view_promotion et select_promotion.
-            </li>
-            <li>
-              Utilisation de HMC et Product Cockpit pour la gestion
-              fonctionnelle et produit.
-            </li>
-          </ul>
-          <p>
-            <strong>Environnement :</strong> SAP Commerce Cloud, Hybris, HMC,
-            Product Cockpit, HTML, CSS, JavaScript, Apache Velocity, Google Tag
-            Manager, Data Layer, Jira, Confluence, Git.
-          </p>
-        </div>
-
-        <div data-date="2021 – 2024">
-          <h3>LVMH</h3>
+        <div data-date="Depuis août 2021">
+          <h3>Louis Vuitton</h3>
           <h4>Développeur Frontend Senior / Vue.js 3</h4>
           <p>
-            Participation à la refonte du site LVMH Careers dans le cadre d’une
-            modernisation frontend. La plateforme reposait sur une architecture
-            PHP headless / Vue.js et sur un existant issu d’un CMS propriétaire.
+            Participation à la refonte du site Louis Vuitton Jobs. La plateforme
+            reposait sur une architecture PHP headless / Vue.js et sur un
+            existant issu d’un CMS propriétaire.
           </p>
           <p>
             J’ai contribué à la migration vers Vue.js 3, à la création de
@@ -485,7 +428,6 @@
             <div class="skill-card-content">
               <h3>E-commerce & tracking</h3>
               <ul>
-                <li>SAP Commerce Cloud / Hybris</li>
                 <li>Salesforce Commerce Cloud / SFCC</li>
                 <li>Fiche produit, catalogue, checkout</li>
                 <li>Promotions, prix barrés, A/B tests</li>
@@ -877,7 +819,7 @@
           </div>
 
           <a
-            href="/data/cv.pdf"
+            href="<%= require('./data/cv.pdf') %>"
             id="cvpdf"
             class="contact-premium-cv"
             target="_blank"

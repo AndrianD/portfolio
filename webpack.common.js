@@ -16,6 +16,13 @@ module.exports = {
   module: {
     rules: [
       {
+        test: /[\\/]data[\\/]cv\.pdf$/,
+        type: 'asset/resource',
+        generator: {
+          filename: 'data/cv.[contenthash:12].pdf',
+        },
+      },
+      {
         test: /\.(sa|sc|c)ss$/,
         exclude: /(node_modules|bower_components)/,
         use: ['style-loader', 'css-loader', 'sass-loader'],

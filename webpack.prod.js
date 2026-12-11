@@ -40,9 +40,8 @@ module.exports = merge(common, {
     new CopyWebpackPlugin({
       patterns: [
         {
-          from: path.resolve(__dirname, 'src/data'),
-          to: path.resolve(__dirname, 'dist/data'),
-          noErrorOnMissing: true,
+          from: path.resolve(__dirname, 'src/data/cv.pdf'),
+          to: 'data/cv.pdf',
         },
         {
           from: path.resolve(__dirname, 'src/favicon.ico'),
